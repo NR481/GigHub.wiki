@@ -23,3 +23,16 @@
 | userId         | int          | not null, foreign key |
 | created_at     | datetime     | not null              |
 | updated_at     | datetime     | not null              |
+
+## Comments
+| Column name    | Data type    | Details               |
+|----------------|--------------|-----------------------|
+| id             | int          | not null, primary key |
+| comment        | text         | not null              |
+| rating         | int          | not null              |
+| imageUrl       | string       |                       |
+| profileId      | int          | not null, foreign key |
+| userId         | int          | not null, foreign key |
+| created_at     | datetime     | not null              |
+| updated_at     | datetime     | not null              |
+
