@@ -1,4 +1,4 @@
-[DB Schema](https://drive.google.com/file/d/1XpPEoL8-Nw98Ng5Rgik3njwU5AEkhY2W/view?usp=sharing)
+![DB Schema](https://github.com/NR481/GigHub/blob/main/mediaFiles/dbschema.png?raw=true)
 
 ## Users
 | Column name    | Data type    | Details               |
@@ -7,8 +7,6 @@
 | username       | string       | not null, unique      |
 | email          | string       | not null, unique      |
 | hashedPassword | string       | not null              |
-| created_at     | datetime     | not null              |
-| updated_at     | datetime     | not null              |
 
 ## Profiles
 | Column name    | Data type    | Details               |
@@ -20,9 +18,8 @@
 | soundUrl       | string       |                       |
 | rating         | int          |                       |
 | category       | string       | not null              |
+| location       | string       | not null              |
 | userId         | int          | not null, foreign key |
-| created_at     | datetime     | not null              |
-| updated_at     | datetime     | not null              |
 
 ## Comments
 | Column name    | Data type    | Details               |
