@@ -21,3 +21,5 @@
 ## Search
 * As a logged-in user, I am able to search for artists offering services
 
+
+
